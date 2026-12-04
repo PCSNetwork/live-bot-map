@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>PCS Network · Live Bot Map</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head><body data-page="index">
+<header>
+  <h1>PCS Network <span>·</span> Live Bot Map</h1>
+  <div class="stats"><span><b id="s-bots">–</b> bots</span><span><b id="s-active">–</b> active now</span><span><b id="s-ev">–</b> actions in 24h</span><span>updated <b id="s-upd">–</b></span></div>
+  <div class="spacer"></div>
+  <input type="search" id="q" placeholder="Search bots or roles" aria-label="Search bots">
+  <nav><a href="index.html" data-p="index">Map</a><a href="constellation.html" data-p="constellation">Constellation</a><a href="list.html" data-p="list">List</a></nav>
+  <div id="clock"></div>
+</header>
+<div id="stale" hidden></div><div id="err" hidden></div>
+<canvas id="map" aria-label="Animated map of PCS Network bots grouped by role"></canvas>
+<div id="legend"></div>
+<div id="tip" hidden></div>
+<div id="ticker"><div class="lbl">LIVE</div><div class="wrap"><div class="track" id="track"></div></div></div>
+<script src="config.js"></script><script src="common.js"></script><script src="shell.js"></script><script src="map.js"></script>
+</body></html>
