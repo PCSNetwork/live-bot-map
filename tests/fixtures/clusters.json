@@ -1,0 +1,3 @@
+{"clusters":[{"id":"command","name":"Command & operations","color":"#2977CB","members":["aaaaaaaa"]},
+{"id":"inboxes","name":"Inboxes & messaging","color":"#BC0D22","members":["bbbbbbbb"]},
+{"id":"other","name":"Other / unsorted","color":"#8A9BB5","members":[],"catch_all":true}]}

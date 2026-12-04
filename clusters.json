@@ -1,0 +1,111 @@
+{
+  "clusters": [
+    {
+      "id": "command",
+      "name": "Command & operations",
+      "color": "#2977CB",
+      "members": [
+        "ba918b8f"
+      ],
+      "member_names": [
+        "Jarvis"
+      ]
+    },
+    {
+      "id": "inboxes",
+      "name": "Inboxes & messaging",
+      "color": "#BC0D22",
+      "members": [
+        "08ed2aa8",
+        "5314db19",
+        "2b329167"
+      ],
+      "member_names": [
+        "Chasity's Gmail",
+        "Notorious JIM",
+        "WhatsApp"
+      ]
+    },
+    {
+      "id": "transactions",
+      "name": "Transactions & MLS",
+      "color": "#F2A900",
+      "members": [
+        "a35f8187",
+        "7b9a388e",
+        "e5b1672f",
+        "e728bffc"
+      ],
+      "member_names": [
+        "Dotloop",
+        "SkySlope",
+        "FlexMLS",
+        "CodeBox"
+      ]
+    },
+    {
+      "id": "crm",
+      "name": "CRM & recruiting",
+      "color": "#2BB673",
+      "members": [
+        "26c5cf01",
+        "90ab2d14"
+      ],
+      "member_names": [
+        "Brivity",
+        "Recruiting"
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing & web",
+      "color": "#B25FD6",
+      "members": [
+        "bf04ec7b",
+        "e4e337ff",
+        "33b0e6cc"
+      ],
+      "member_names": [
+        "Marketing",
+        "Lovable",
+        "Drive"
+      ]
+    },
+    {
+      "id": "backoffice",
+      "name": "Back office & automation",
+      "color": "#1FB5C9",
+      "members": [
+        "7ca6d841",
+        "7e2be1b7"
+      ],
+      "member_names": [
+        "Accounting",
+        "Pabbly"
+      ]
+    },
+    {
+      "id": "utilities",
+      "name": "Utilities",
+      "color": "#E8746A",
+      "members": [
+        "1978a952",
+        "d4d750eb",
+        "e08756fd"
+      ],
+      "member_names": [
+        "Ghost · Privacy Scrubber",
+        "dr eggbot v2",
+        "Live Bot Map"
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Other / unsorted",
+      "color": "#8A9BB5",
+      "members": [],
+      "member_names": [],
+      "catch_all": true
+    }
+  ]
+}
