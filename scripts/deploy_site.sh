@@ -45,7 +45,11 @@ def call(m, path, body=None):
     try:
         with urllib.request.urlopen(r, timeout=30) as x: return x.status, json.loads(x.read() or b"{}")
     except urllib.error.HTTPError as e: return e.code, {}
-s, info = call("GET", "/pages")
+import time
+for _ in range(6):  # pushing gh-pages can auto-enable Pages; GET may 403 briefly meanwhile
+    s, info = call("GET", "/pages")
+    if s in (200, 404): break
+    time.sleep(10)
 if s == 404:
     s, info = call("POST", "/pages", {"source": {"branch": "gh-pages", "path": "/"}})
 print("pages:", s, info.get("html_url", ""))
